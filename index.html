@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adept — a new skill every day</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">◆</span>
+      <span class="wordmark">Adept</span>
+    </div>
+    <div class="streak" id="streak" title="Your current streak">
+      <span class="flame">✦</span>
+      <span id="streak-count">0</span>
+    </div>
+  </header>
+
+  <main id="view-today" class="view">
+    <p class="eyebrow"><span id="day-label">Day 1</span> · <span id="date-label"></span></p>
+    <div id="today-card"></div>
+  </main>
+
+  <main id="view-browse" class="view hidden">
+    <h2 class="browse-title">The journey</h2>
+    <p class="browse-sub">One skill a day. Future days unlock as you go.</p>
+    <div id="browse-list" class="browse-list"></div>
+  </main>
+
+  <main id="view-detail" class="view hidden">
+    <button class="back" id="back-btn">← Back</button>
+    <div id="detail-card"></div>
+  </main>
+
+  <nav class="tabbar">
+    <button class="tab active" data-view="today">Today</button>
+    <button class="tab" data-view="browse">Journey</button>
+  </nav>
+
+  <script src="skills.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
